@@ -1,2 +1,2 @@
-# codealpha_task
+# codealpha_tasks
 Machine Learning internship project for CodeAlpha
